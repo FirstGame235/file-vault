@@ -9,12 +9,10 @@ class FileVault(ctk.CTk):
         self.title("Secure File Vault")
         self.geometry("450x450")
         ctk.set_appearance_mode("dark")
-        
-        # 1. Key Management Logic
+
         if not os.path.exists("secret.key"):
             self.generate_key()
-            
-        # 2. UI Elements
+
         self.label = ctk.CTkLabel(self, text="File Encryption Vault", font=("Arial", 22, "bold"))
         self.label.pack(pady=20)
         
